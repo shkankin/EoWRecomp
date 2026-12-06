@@ -19,6 +19,14 @@
 
 ---
 
+> [!CAUTION]
+> **This repository is archived and will no longer receive updates.**
+> Its fixes were merged into [patrickksmdev/EoWRecomp](https://github.com/patrickksmdev/EoWRecomp) `v0.6.0`
+> (PRs [#1](https://github.com/patrickksmdev/EoWRecomp/pull/1), [#2](https://github.com/patrickksmdev/EoWRecomp/pull/2),
+> [#3](https://github.com/patrickksmdev/EoWRecomp/pull/3) and [#5](https://github.com/patrickksmdev/EoWRecomp/pull/5)),
+> which is archived too. For an actively maintained and more complete *Echoes of Wisdom* recompilation, see
+> **[ReTri](https://github.com/peiikai/ReTri)**, by the author of [LAS Recomp](https://github.com/peiikai/LASRecomp).
+
 EoWRecomp translates the game's ARM64 machine code into C ahead of time and recompiles it for the PC. Its runtime
 replaces the Switch operating-system services the game uses and implements the NVN graphics API on top of Vulkan.
 
