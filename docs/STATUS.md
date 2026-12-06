@@ -2,6 +2,14 @@
 
 Atualizado: 2026-11-25 (sessão 10: versão 1.1.0 do jogo, Bazzite / AppImage, Async por padrão — ver abaixo). Antes: 2026-11-24 (sessão 9: Windows / RTX 3070). Antes: 2026-11-20 (sessão 8: Linux x86-64 / RX 7600 RADV — `v0.5.0`: pré-compilação de shaders no launcher (`shader_prep`), padrão `SHADER_SYNC`, suporte ao RecompLauncher e correção da iluminação/IBL dinâmica de cubemap).
 
+
+## Repositório arquivado (2026-12-05)
+- O Patrick fez merge dos nossos PRs #1 (Windows / NVIDIA), #2 (1.1.0 + som), #3 (fonte do AppImage) e #5 (crash do
+  RADV na fenda) na v0.6.0 dele e arquivou o repositório, indicando o **ReTri** (https://github.com/peiikai/ReTri), do
+  autor do LASRecomp, como projeto ativo. Este fork (shkankin/EoWRecomp) foi arquivado também, com o mesmo aviso no
+  README. Último estado: 1.0.0 e 1.1.0 jogáveis no Windows (RTX 3070) e no Bazzite (Legion Go 2, AppImage).
+- Ideias que ficaram sem fazer: medir uso de CPU por thread (bateria), o thread de áudio acordando a cada 1 ms,
+  suporte a arquivos de cheat do Atmosphère e pasta de mods de assets.
 ## Sessão 10 (2026-11-25): versão 1.1.0 do jogo; Linux (Bazzite) pelo AppImage; Async por padrão
 
 O usuário vai jogar no Bazzite (Fedora Atomic, Radeon 890M, aberto pela Steam / Gamescope) e pediu a versão 1.1.0
